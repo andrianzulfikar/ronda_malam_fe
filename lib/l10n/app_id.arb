@@ -1,0 +1,62 @@
+{
+  "@@locale": "id",
+  "appTitle": "Ronda Malam",
+  "menuIntro": "Goyang perabotnya, usir hantunya, lalu amankan rumahnya.",
+  "menuStart": "Mulai ronda",
+  "menuLoading": "Menyiapkan rumah",
+  "sceneFailed": "Rumahnya gagal dibuka. Coba lagi, ya.",
+  "menuRetry": "Coba lagi",
+  "menuSoundOn": "Suara nyala",
+  "menuSoundOff": "Suara mati",
+  "menuLanguage": "Bahasa",
+  "health": "Nyawa",
+  "spirit": "Sukma",
+  "sweep": "Sapu Lidi",
+  "spiritSweep": "Sapu Sukma",
+  "dodge": "Hindar",
+  "leave": "Menu",
+  "stick": "Tuas untuk bergerak",
+  "goalPocong": "Usir pocong yang tersisa",
+  "goalBoss": "Usir kuntilanak",
+  "bossName": "Kuntilanak",
+  "bossComing": "Penunggu kamar datang",
+  "lowSpirit": "Sukma belum cukup",
+  "popCoin": "+1 koin",
+  "popHeal": "+15 nyawa",
+  "popEnergy": "+15 sukma",
+  "popPocong": "Pocong!",
+  "popGrounded": "Jatuh!",
+  "popFloating": "Melayang",
+  "winTitle": "Rumah aman",
+  "loseTitle": "Istirahat dulu",
+  "loseText": "Saat kuntilanak melayang, pakai Sapu Sukma. Setelah ia jatuh, baru sapu.",
+  "again": "Ronda lagi",
+  "home": "Ke menu",
+  "coinCount": "{count} koin",
+  "@coinCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "goalProps": "Perabot digoyang {n}/{m}",
+  "@goalProps": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "winText": "Kuntilanaknya pergi. Koin terkumpul: {n}.",
+  "@winText": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  }
+}

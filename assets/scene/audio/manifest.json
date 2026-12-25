@@ -1,0 +1,97 @@
+{
+  "coin": {
+    "file": "coin.mp3",
+    "generation_id": "TGh5RPB5Mztrh0HrjO57",
+    "source": "ElevenLabs"
+  },
+  "dive": {
+    "file": "dive.mp3",
+    "generation_id": "R5Df9mDUbDugY2mBYytp",
+    "source": "ElevenLabs"
+  },
+  "dodge": {
+    "file": "dodge.mp3",
+    "generation_id": "qGrItEwFoxcKbmmWFes7",
+    "source": "ElevenLabs"
+  },
+  "door": {
+    "file": "door.mp3",
+    "generation_id": "Ukc5QKi9VIS6CZ0ihVOT",
+    "source": "ElevenLabs"
+  },
+  "giggle": {
+    "file": "giggle.mp3",
+    "generation_id": "zjoO2dPJpaeePF6z3IW1",
+    "source": "ElevenLabs"
+  },
+  "grumble": {
+    "file": "grumble.mp3",
+    "generation_id": "vjZnWSyEOA1Mzd3Fo97s",
+    "source": "ElevenLabs"
+  },
+  "hit": {
+    "file": "hit.mp3",
+    "generation_id": "3QC6JoKreUt2KJHnXlCQ",
+    "source": "ElevenLabs"
+  },
+  "hop": {
+    "file": "hop.mp3",
+    "generation_id": "C7XnexXz2iI1tuY9Ajqc",
+    "source": "ElevenLabs"
+  },
+  "kentongan": {
+    "file": "kentongan.mp3",
+    "generation_id": "8tAxkxo1x05XvAANv1SA",
+    "source": "ElevenLabs"
+  },
+  "lose": {
+    "file": "lose.mp3",
+    "generation_id": "wrSrGtwhw79xFVMb57CB",
+    "source": "ElevenLabs"
+  },
+  "music_boss": {
+    "file": "music_boss.mp3",
+    "generation_id": "fL7KmfxXPKQ3XHfcNcEP",
+    "source": "ElevenLabs"
+  },
+  "music_menu": {
+    "file": "music_menu.mp3",
+    "generation_id": "a29aaSm9HY8qK7HbcrJh",
+    "source": "ElevenLabs"
+  },
+  "music_patrol": {
+    "file": "music_patrol.mp3",
+    "generation_id": "otiFu6Ya0AdKhMt5helJ",
+    "source": "ElevenLabs"
+  },
+  "poof": {
+    "file": "poof.mp3",
+    "generation_id": "DdvGT6Z9xXvOVuPRvgJZ",
+    "source": "ElevenLabs"
+  },
+  "shake": {
+    "file": "shake.mp3",
+    "generation_id": "II8KGwXZcJcwJvEcXCKw",
+    "source": "ElevenLabs"
+  },
+  "spirit": {
+    "file": "spirit.mp3",
+    "generation_id": "gToZwc6ajH9T63n30JKb",
+    "source": "ElevenLabs"
+  },
+  "sweep": {
+    "file": "sweep.mp3",
+    "generation_id": "jYBG9PTydPjawtwwQMXB",
+    "source": "ElevenLabs"
+  },
+  "tap": {
+    "file": "tap.mp3",
+    "generation_id": "cyyVJLyOEZ4efMw3sLfF",
+    "source": "ElevenLabs"
+  },
+  "win": {
+    "file": "win.mp3",
+    "generation_id": "FT3Dss2ko2JJJB0UX7eu",
+    "source": "ElevenLabs"
+  }
+}
